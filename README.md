@@ -1,6 +1,6 @@
 # DBSTrack
 
-**DBSTrack: Depth-Specialized Dual-Branch Siamese Tracking in a Single Lightweight Backbone**
+**DBSTrack: Depth-Specialized Dual-Branch Siamese Tracking on a Single Lightweight Backbone**
 
 Alhou Harouna Adamou, Wenjun Zhou — Southwest Petroleum University
 
