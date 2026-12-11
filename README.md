@@ -4,7 +4,7 @@
 
 Alhou Harouna Adamou, Wenjun Zhou — Southwest Petroleum University
 
-DBSTrack is a lightweight Siamese tracker (2.03 M parameters, 1.13 GMACs) that reads one MobileNetV3-Large
+DBSTrack is a lightweight Siamese tracker (2.03 M parameters, 1.02 GMACs) that reads one MobileNetV3-Large
 backbone at two depths. A stride-8 branch keeps the spatial detail needed for localization and a stride-16 branch
 carries the semantic context; the stride-32 stage is discarded. The template conditions the search stream inside
 the backbone (template modulation at stride 8 and stride 16, one low-resolution attention block on the stride-16
