@@ -58,7 +58,7 @@ CPU speed: `python cpu_fps.py OTB100`.
 
 `raw_results/` holds the boxes of the published model (`models/dbstrack.pth`, tracker parameters of `test.py`) on
 OTB100, LaSOT, TC128, NFS30, UAV123 and DTB70: one `<sequence>.txt` per sequence, one box per frame
-(x, y, w, h, 1-based pixel coordinates as written by the got10k toolkit). `raw_results/TrackingNet/` holds the
+(x, y, w, h, 1-based pixel coordinates as written by the got10k toolkit). `raw_results/TrackingNet/GOT10k_Test` holds the
 archive submitted to the TrackingNet evaluation server.
 
 ## Training
